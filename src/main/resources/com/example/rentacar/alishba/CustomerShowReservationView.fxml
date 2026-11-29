@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="customerShowReservationPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rentacar.alishba.CustomerShowReservationViewController">
+   <children>
+      <TableView fx:id="showReservationTV" layoutX="12.0" layoutY="145.0" prefHeight="200.0" prefWidth="575.0">
+         <columns>
+            <TableColumn fx:id="bookingIdTC" prefWidth="176.79998779296875" text="booking ID" />
+            <TableColumn fx:id="carModelTC" prefWidth="199.20001220703125" text="Car Model" />
+            <TableColumn fx:id="bookingStatusTC" prefWidth="197.5999755859375" text="Booking Status" />
+         </columns>
+      </TableView>
+      <Button layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#previousPageButtonOA" text="Previous Page" />
+      <Button layoutX="415.0" layoutY="14.0" mnemonicParsing="false" onAction="#cancelSelectedReservationButtonOA" prefHeight="26.0" prefWidth="170.0" text="Cancel Selected Reservation" />
+      <Button layoutX="14.0" layoutY="107.0" mnemonicParsing="false" onAction="#viewReservationsButtonOA" prefHeight="26.0" prefWidth="138.0" text="View Reservations" />
+      <Label fx:id="errorLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="119.0" layoutY="18.0" prefHeight="18.0" prefWidth="279.0" textFill="RED" />
+      <Label layoutX="232.0" layoutY="111.0" text="Filter based on car model:" />
+      <Button layoutX="542.0" layoutY="107.0" mnemonicParsing="false" onAction="#filterButtonOA" text="Filter" />
+      <ComboBox fx:id="reservationModelFilteringCB" layoutX="379.0" layoutY="107.0" prefWidth="150.0" />
+   </children>
+</AnchorPane>
