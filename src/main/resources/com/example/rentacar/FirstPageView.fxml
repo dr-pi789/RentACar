@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="firstViewPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rentacar.FirstPageViewController">
+   <children>
+      <ImageView fitHeight="400.0" fitWidth="607.0" opacity="0.12" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@rent_a_car_image_horizontal.jpg" />
+         </image>
+      </ImageView>
+      <Button layoutX="95.0" layoutY="178.0" mnemonicParsing="false" onAction="#registerButtonOA" prefHeight="43.0" prefWidth="154.0" text="Register Now!">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="42.0" prefHeight="82.0" prefWidth="514.0" text="WELCOME TO RENT A CAR" textFill="#050505" underline="true">
+         <font>
+            <Font size="38.0" />
+         </font>
+      </Label>
+      <Label layoutX="280.0" layoutY="180.0" text="OR">
+         <font>
+            <Font name="System Bold" size="27.0" />
+         </font>
+      </Label>
+      <Button layoutX="353.0" layoutY="178.0" mnemonicParsing="false" onAction="#loginButtonOA" prefHeight="43.0" prefWidth="154.0" text="Login">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane fx:id="feedbackOfficerManageReviewsPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rentacar.ahnaf.FeedbackOfficerManageReviewsViewController">
+   <children>
+      <TableView fx:id="reviewTV" layoutX="12.0" layoutY="159.0" prefHeight="200.0" prefWidth="575.0">
+         <columns>
+            <TableColumn fx:id="customerTC" prefWidth="200.79998779296875" text="Customer (Name, ID)" />
+            <TableColumn fx:id="carTC" prefWidth="198.4000244140625" text="Car (Model, ID)" />
+            <TableColumn fx:id="reviewTC" prefWidth="175.199951171875" text="Review" />
+         </columns>
+      </TableView>
+      <Button layoutX="14.0" layoutY="28.0" mnemonicParsing="false" onAction="#previousPageButtonOA" text="Previous Page" />
+      <Button layoutX="14.0" layoutY="121.0" mnemonicParsing="false" onAction="#viewReviewsButtonOA" prefHeight="26.0" prefWidth="138.0" text="View Reviews" />
+      <Label fx:id="errorLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="119.0" layoutY="32.0" prefHeight="18.0" prefWidth="464.0" textFill="RED" />
+      <Button layoutX="380.0" layoutY="121.0" mnemonicParsing="false" onAction="#viewFeedbackButtonOA" prefHeight="26.0" prefWidth="202.0" text="View Feedback for a Specific Car" />
+   </children>
+</AnchorPane>
